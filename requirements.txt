@@ -1,11 +1,2 @@
-registro-voti/
-├── .github/
-│   └── workflows/
-│       └── ci.yml
-├── registro/
-│   ├── __init__.py
-│   └── voti.py
-├── tests/
-│   └── test_voti.py
-├── requirements.txt
-└── README.md
+pytest
+pytest-cov
